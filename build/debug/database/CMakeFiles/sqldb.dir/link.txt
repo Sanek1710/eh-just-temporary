@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsqldb.a  CMakeFiles/sqldb.dir/sqlite3.cpp.o
+/usr/bin/ranlib libsqldb.a

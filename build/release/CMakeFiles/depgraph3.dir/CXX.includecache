@@ -1,0 +1,46 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/user/playground/depgraph/compressed_reachability.cpp
+compressed_reachability.h
+/home/user/playground/depgraph/compressed_reachability.h
+iostream
+-
+queue
+-
+bitset
+-
+
+/home/user/playground/depgraph/compressed_reachability.h
+vector
+-
+unordered_map
+-
+unordered_set
+-
+algorithm
+-
+cmath
+-
+
+/home/user/playground/depgraph/main-graph.cpp
+compressed_reachability.h
+/home/user/playground/depgraph/compressed_reachability.h
+cstddef
+-
+iostream
+-
+chrono
+-
+random
+-
+vector
+-
+set
+-
+

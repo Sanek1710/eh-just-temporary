@@ -1,0 +1,137 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				},
+				{
+					"build" : "database",
+					"childIndexes" : 
+					[
+						2
+					],
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "database"
+				},
+				{
+					"build" : "database/sqlite3",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.0"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "database/sqlite3",
+					"targetIndexes" : 
+					[
+						5
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "depgraph",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "db::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-db-Debug-2f3905de356c45110c3a.json",
+					"name" : "db",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "decomp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-decomp-Debug-45f74009d3b3ef7c2c5e.json",
+					"name" : "decomp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "depgraph::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-depgraph-Debug-efe56bbf8c32c8a40a48.json",
+					"name" : "depgraph",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "depgraph2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-depgraph2-Debug-79b2a117258a0a24ada8.json",
+					"name" : "depgraph2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "depgraph3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-depgraph3-Debug-ac696a67b47354dc3993.json",
+					"name" : "depgraph3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "sqlite3::@042646ea9ad983f9b47c",
+					"jsonFile" : "target-sqlite3-Debug-f7ac6d871d17f2d58d2d.json",
+					"name" : "sqlite3",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/user/playground/depgraph/build/debug",
+		"source" : "/home/user/playground/depgraph"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 0
+	}
+}

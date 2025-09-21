@@ -1,0 +1,1 @@
+/usr/bin/g++  -g   CMakeFiles/depgraph.dir/main.cpp.o  -o depgraph  database/sqlite3/libsqlite3.a -lpthread -ldl 

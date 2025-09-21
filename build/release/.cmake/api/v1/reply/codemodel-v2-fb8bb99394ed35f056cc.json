@@ -1,0 +1,193 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						3
+					],
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						7
+					]
+				},
+				{
+					"build" : "database",
+					"childIndexes" : 
+					[
+						2
+					],
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "database"
+				},
+				{
+					"build" : "database/sqlite3",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.0"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "database/sqlite3",
+					"targetIndexes" : 
+					[
+						6
+					]
+				},
+				{
+					"build" : "third-party",
+					"childIndexes" : 
+					[
+						4
+					],
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "third-party"
+				},
+				{
+					"build" : "third-party/unordered_dense",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "third-party/unordered_dense"
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					"name" : "depgraph",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						4
+					],
+					"name" : "unordered_dense",
+					"parentIndex" : 0
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "db::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-db-Release-68d33bb855f6ab4d0676.json",
+					"name" : "db",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "decomp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-decomp-Release-1b36c95bfe2362d62bdb.json",
+					"name" : "decomp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "depgraph::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-depgraph-Release-ce6fdc80f7d554f9d430.json",
+					"name" : "depgraph",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "depgraph3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-depgraph3-Release-7aec9f9f8498fe949e92.json",
+					"name" : "depgraph3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "file-index::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-file-index-Release-c7f3766c65528de8ae7b.json",
+					"name" : "file-index",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rand-graph::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rand-graph-Release-b72b38aed8cfa9dee4eb.json",
+					"name" : "rand-graph",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "sqlite3::@042646ea9ad983f9b47c",
+					"jsonFile" : "target-sqlite3-Release-c4abe1c8d7b9f18a6c28.json",
+					"name" : "sqlite3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "string-storage::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-string-storage-Release-6666b4d61beb0e72a952.json",
+					"name" : "string-storage",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/user/playground/depgraph/build/release",
+		"source" : "/home/user/playground/depgraph"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 0
+	}
+}

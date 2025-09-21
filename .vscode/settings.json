@@ -1,0 +1,11 @@
+{
+  "search.exclude": {
+    "**/.git": true,
+    "**/benchmark": true,
+    "**/tmp": true,
+    "benchmark": true,
+  },
+  "files.exclude": {
+    "benchmark/OpenBCM/*": true,
+  }
+}

@@ -1,0 +1,37 @@
+[
+{
+  "directory": "/home/user/playground/depgraph/build/debug",
+  "command": "/usr/bin/g++    -g   -std=gnu++17 -o CMakeFiles/depgraph3.dir/main-graph.cpp.o -c /home/user/playground/depgraph/main-graph.cpp",
+  "file": "/home/user/playground/depgraph/main-graph.cpp"
+},
+{
+  "directory": "/home/user/playground/depgraph/build/debug",
+  "command": "/usr/bin/g++    -g   -std=gnu++17 -o CMakeFiles/depgraph3.dir/compressed_reachability.cpp.o -c /home/user/playground/depgraph/compressed_reachability.cpp",
+  "file": "/home/user/playground/depgraph/compressed_reachability.cpp"
+},
+{
+  "directory": "/home/user/playground/depgraph/build/debug",
+  "command": "/usr/bin/g++    -g   -std=gnu++17 -o CMakeFiles/depgraph2.dir/main2.cpp.o -c /home/user/playground/depgraph/main2.cpp",
+  "file": "/home/user/playground/depgraph/main2.cpp"
+},
+{
+  "directory": "/home/user/playground/depgraph/build/debug",
+  "command": "/usr/bin/g++   -I/home/user/playground/depgraph/database -I/home/user/playground/depgraph/database/sqlite3  -g   -std=gnu++17 -o CMakeFiles/depgraph.dir/main.cpp.o -c /home/user/playground/depgraph/main.cpp",
+  "file": "/home/user/playground/depgraph/main.cpp"
+},
+{
+  "directory": "/home/user/playground/depgraph/build/debug",
+  "command": "/usr/bin/g++    -g   -std=gnu++17 -o CMakeFiles/decomp.dir/decomp.cpp.o -c /home/user/playground/depgraph/decomp.cpp",
+  "file": "/home/user/playground/depgraph/decomp.cpp"
+},
+{
+  "directory": "/home/user/playground/depgraph/build/debug",
+  "command": "/usr/bin/g++   -I/home/user/playground/depgraph/database -I/home/user/playground/depgraph/database/sqlite3  -g   -std=gnu++17 -o CMakeFiles/db.dir/db.cpp.o -c /home/user/playground/depgraph/db.cpp",
+  "file": "/home/user/playground/depgraph/db.cpp"
+},
+{
+  "directory": "/home/user/playground/depgraph/build/debug/database/sqlite3",
+  "command": "/usr/bin/gcc  -I/home/user/playground/depgraph/database/sqlite3  -g   -o CMakeFiles/sqlite3.dir/sqlite3.c.o   -c /home/user/playground/depgraph/database/sqlite3/sqlite3.c",
+  "file": "/home/user/playground/depgraph/database/sqlite3/sqlite3.c"
+}
+]

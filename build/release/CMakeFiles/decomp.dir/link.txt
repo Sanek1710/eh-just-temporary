@@ -1,0 +1,1 @@
+/usr/bin/g++  -O3 -DNDEBUG   CMakeFiles/decomp.dir/decomp.cpp.o  -o decomp 

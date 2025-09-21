@@ -1,0 +1,12 @@
+/home/user/playground/depgraph/build/debug/CMakeFiles/rebuild_cache.dir
+/home/user/playground/depgraph/build/debug/CMakeFiles/edit_cache.dir
+/home/user/playground/depgraph/build/debug/CMakeFiles/depgraph3.dir
+/home/user/playground/depgraph/build/debug/CMakeFiles/depgraph2.dir
+/home/user/playground/depgraph/build/debug/CMakeFiles/depgraph.dir
+/home/user/playground/depgraph/build/debug/CMakeFiles/decomp.dir
+/home/user/playground/depgraph/build/debug/CMakeFiles/db.dir
+/home/user/playground/depgraph/build/debug/database/CMakeFiles/rebuild_cache.dir
+/home/user/playground/depgraph/build/debug/database/CMakeFiles/edit_cache.dir
+/home/user/playground/depgraph/build/debug/database/sqlite3/CMakeFiles/rebuild_cache.dir
+/home/user/playground/depgraph/build/debug/database/sqlite3/CMakeFiles/edit_cache.dir
+/home/user/playground/depgraph/build/debug/database/sqlite3/CMakeFiles/sqlite3.dir

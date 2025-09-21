@@ -1,0 +1,1 @@
+/usr/bin/g++  -O3 -DNDEBUG   CMakeFiles/file-index.dir/file-index.cpp.o  -o file-index  database/sqlite3/libsqlite3.a -lpthread -ldl 
